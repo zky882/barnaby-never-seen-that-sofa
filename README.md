@@ -12,7 +12,7 @@ Free entry, one image: a giant ginger fold-eared cat pleading innocence beside a
 python3 main.py
 ```
 
-Writes the entry image to `/output/entry.png` (a whole 1024x1024 JPEG, 370,641 bytes, embedded in `main.py`) and self-checks size, dimensions and sha256 before finishing.
+Writes the entry image to `/output/entry.png` (a whole 1024x1024 JPEG, 370,641 bytes, copied from `entry.jpg`) and self-checks size, dimensions and sha256 before finishing.
 
 ---
 
